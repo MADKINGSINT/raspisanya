@@ -1,0 +1,6 @@
+beautifulsoup4>=4.14,<5
+pdfplumber>=0.11,<1
+pypdf>=6,<7
+python-telegram-bot>=22,<23
+requests>=2.32,<3
+tzdata>=2025.2
